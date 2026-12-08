@@ -1,0 +1,10 @@
+*.jou
+*.log
+*.str
+*.dmp
+.Xil/
+.DS_Store
+Project_MMX.runs/
+Project_MMX.sim/
+Project_MMX.gen/
+Project_MMX.ip_user_files/
